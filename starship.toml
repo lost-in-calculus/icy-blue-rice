@@ -1,0 +1,36 @@
+format = """
+[](#89dceb)\
+$username\
+[](bg:#cba6f7 fg:#89dceb)\
+$git_branch\
+[](bg:#89b4fa fg:#cba6f7)\
+$directory\
+[](fg:#89b4fa)\
+$git_status\
+$line_break\
+$character"""
+
+[username]
+show_always = true
+style_user = "bg:#89dceb fg:#1e1e2e"
+style_root = "bg:#89dceb fg:#1e1e2e"
+format = '[ $user ]($style)'
+
+[git_branch]
+symbol = " "
+style = "bg:#cba6f7 fg:#1e1e2e"
+format = '[ $symbol$branch ]($style)'
+
+[directory]
+style = "bg:#89b4fa fg:#1e1e2e"
+format = "[ 󰉋 $path ]($style)"
+truncation_length = 3
+truncation_symbol = "…/"
+
+[git_status]
+style = "fg:#a6e3a1"
+format = ' [+$added$modified$untracked]($style)'
+
+[character]
+success_symbol = "[╰─>](fg:#89dceb)"
+error_symbol = "[╰─>](fg:#f38ba8)"
